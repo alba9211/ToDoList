@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ToDoApp</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/reset.css" />
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="site-header__logo-wrap">
+          <img src="assets/Logo.svg" alt="логотип" class="site-header__logo" />
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="todo">
+        <div class="container">
+          <form id="form" action="" class="todo-form">
+            <input
+              id="input"
+              type="text"
+              placeholder="Напишите задачу"
+              class="todo-form__input"
+            />
+            <button class="todo-form__submit" type="submit">Создать</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="task-stats">
+        <div class="container">
+          <div class="task-stats__inner">
+            <div class="task-stats__item task-stats__item--all">
+              <p class="task-stats__label">Всего</p>
+              <p class="task-stats__count"></p>
+            </div>
+            <div class="task-stats__item task-stats__item--done">
+              <p class="task-stats__label">Выполнено</p>
+              <p class="task-stats__count"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="tasks">
+        <div class="container">
+          <div class="tasks__inner">
+            <div class="tasks__empty">
+              <div class="tasks__empty-inner">
+                <img
+                  src="assets/Clipboard.svg"
+                  alt="иконка планшета для задач"
+                  class="tasks__empty-img"
+                />
+                <p class="tasks__empty-text">Задач нет</p>
+              </div>
+            </div>
+
+            <div class="tasks__list"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="task-filters">
+        <div class="container">
+          <div class="task-filters__inner">
+            <button class="task-filters__btn-all btn-active">Все</button>
+            <button class="task-filters__btn-active">Активные</button>
+            <button class="task-filters__btn-done">Завершенные</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
